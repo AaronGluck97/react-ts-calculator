@@ -1,0 +1,45 @@
+.container {
+    padding-top: 2rem;
+    background-color: inherit;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 1em;
+    flex-wrap: wrap;
+    margin: auto;
+
+    .title {
+        margin: 0;
+    }
+}
+
+.add {
+    align-self: flex-end;
+    border: none;
+    margin: 1rem;
+    padding: 1rem 1rem;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(180deg, rgb(36, 138, 172), rgb(14, 81, 175));
+    /* Make text stand out */
+    //text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+
+    /* Optional: add subtle border to separate text from bright areas */
+    //-webkit-text-stroke: 0.5px rgba(0, 0, 0, 0.5);
+
+    transition: transform 0.15s ease, filter 0.15s ease;
+
+    &:hover {
+        filter: brightness(1.15);
+    }
+
+    &:active {
+        transform: translateY(2px);
+    }
+}
